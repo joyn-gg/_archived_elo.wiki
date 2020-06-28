@@ -1,7 +1,12 @@
 # ELO
-A discord custom games team vs team bot
-Easily customizable for games such as warface, cs:go, rainbow 6 siege, blacksquad and more!!
+ELO is a PUG (pick up game) bot. It allows you to host competitions with ranks and leaderboards for any team v team game. Supports CS:GO, Rainbow 6 Siege, BlackSquad, PlanetSide2, Valorant, League & many more games!
 
-Welcome to the ELO Bot wiki!
+![](https://top.gg/api/widget/500792300566216704.svg)
 
-ELO Bot is a discord bot that allows you to host your own pickup games and live competitions.
+
+## Welcome to the Wiki!
+
+Feel free to browse a list of [commands](https://github.com/tournament-kings/legacy_elo/wiki/Commands) or [frequently asked questions](https://github.com/tournament-kings/legacy_elo/wiki/FAQ)
+
+## Need additional support?
+Join the [ELO support server](https://link.psiv.me/eloserver)
